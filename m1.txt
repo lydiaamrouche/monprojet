@@ -1,1 +1,1 @@
-texte_a_afficher_sur_le_fichier 
+salut, c'est Lydia
